@@ -1,9 +1,9 @@
-# Render Blueprint for Vedant Merchant Assist
+# Render Blueprint for Smit Menpara Merchant Assist
 # https://docs.render.com/infrastructure-as-code
 
 services:
   - type: web
-    name: vedant-merchant-assist
+    name: smit-merchant-assist
     runtime: python
     region: oregon
     plan: free
@@ -17,15 +17,15 @@ services:
       - key: PYTHON_VERSION
         value: "3.12.0"
       - key: TEAM_NAME
-        value: "Vedant Merchant Assist"
+        value: "Smit Menpara Merchant Assist"
       - key: TEAM_MEMBERS
-        value: "Vedant Nehete"
+        value: "Smit Menpara"
       - key: CONTACT_EMAIL
-        value: "nehetevedant9@gmail.com"
+        value: "not-provided"
       - key: BOT_VERSION
         value: "1.0.0"
       - key: BOT_MODEL
-        value: "vedant-deterministic-composer-v1"
+        value: "smit-deterministic-composer-v1"
       - key: GEMINI_API_KEY
         sync: false
       - key: GEMINI_MODEL

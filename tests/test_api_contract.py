@@ -7,7 +7,7 @@ def test_healthz_and_metadata(client):
     assert health.json()["status"] == "ok"
     metadata = client.get("/v1/metadata")
     assert metadata.status_code == 200
-    assert metadata.json()["model"] == "smit-deterministic-composer-v1"
+    assert metadata.json()["model"] == "vaibhav-deterministic-composer-v1"
 
 
 def test_context_versioning(client, sample_contexts):

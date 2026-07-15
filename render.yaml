@@ -1,9 +1,9 @@
-# Render Blueprint for Smit Menpara Merchant Assist
+# Render Blueprint for Vaibhav Kumar Merchant Assist
 # https://docs.render.com/infrastructure-as-code
 
 services:
   - type: web
-    name: smit-merchant-assist
+    name: vaibhav-merchant-assist
     runtime: python
     region: oregon
     plan: free
@@ -17,15 +17,15 @@ services:
       - key: PYTHON_VERSION
         value: "3.12.0"
       - key: TEAM_NAME
-        value: "Smit Menpara Merchant Assist"
+        value: "Vaibhav Kumar Merchant Assist"
       - key: TEAM_MEMBERS
-        value: "Smit Menpara"
+        value: "Vaibhav Kumar"
       - key: CONTACT_EMAIL
         value: "not-provided"
       - key: BOT_VERSION
         value: "1.0.0"
       - key: BOT_MODEL
-        value: "smit-deterministic-composer-v1"
+        value: "vaibhav-deterministic-composer-v1"
       - key: GEMINI_API_KEY
         sync: false
       - key: GEMINI_MODEL

@@ -1,5 +1,5 @@
 [project]
-name = "smit-merchant-assist"
+name = "vaibhav-merchant-assist"
 version = "1.0.0"
 description = "Custom deterministic merchant engagement bot for the magicpin AI assessment"
 requires-python = ">=3.12"

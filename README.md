@@ -1,8 +1,8 @@
-# Smit Menpara Merchant Assist
+# Vaibhav Kumar Merchant Assist
 
 FastAPI submission bot for the final magicpin AI Challenge harness.
 
-Submitted by Smit Menpara. The supplied challenge package is available in `challenge/` for local simulation.
+Submitted by Vaibhav Kumar. The supplied challenge package is available in `challenge/` for local simulation.
 
 ## Approach
 

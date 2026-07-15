@@ -11,9 +11,9 @@ if load_dotenv:
 
 
 class Settings(BaseModel):
-    team_name: str = os.getenv("TEAM_NAME", "Smit Menpara Merchant Assist")
-    team_members: list[str] = [name.strip() for name in os.getenv("TEAM_MEMBERS", "Smit Menpara").split(",") if name.strip()]
-    model: str = os.getenv("BOT_MODEL", "smit-deterministic-composer-v1")
+    team_name: str = os.getenv("TEAM_NAME", "Vaibhav Kumar Merchant Assist")
+    team_members: list[str] = [name.strip() for name in os.getenv("TEAM_MEMBERS", "Vaibhav Kumar").split(",") if name.strip()]
+    model: str = os.getenv("BOT_MODEL", "vaibhav-deterministic-composer-v1")
     approach: str = "custom rule-based trigger composer with reply routing, consent checks, and context-version memory"
     contact_email: str = os.getenv("CONTACT_EMAIL", "not-provided")
     version: str = os.getenv("BOT_VERSION", "1.0.0")
